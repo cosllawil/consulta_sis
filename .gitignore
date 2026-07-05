@@ -1,0 +1,7 @@
+cookie_sis_*.txt
+*.log
+*.tmp
+*.temp
+
+.DS_Store
+Thumbs.db

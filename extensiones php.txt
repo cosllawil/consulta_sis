@@ -1,0 +1,2 @@
+extensión = intl;
+extensión = curl;
